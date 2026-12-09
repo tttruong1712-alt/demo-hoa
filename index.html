@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>DEMO trang chủ — gian hàng hoa tươi (khung bố cục)</title>
+<style>
+:root{--rose:#c2456b;--rose-d:#9c2f50;--blush:#fbeef2;--sage:#5f7f68;--sage-l:#eaf1ec;--ink:#2a2226;--mute:#6f6368;--line:#eadfe3;--bg:#fffdfd;--r:14px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600;line-height:1.2}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+section{padding:48px 0}
+.tag{display:inline-block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;background:#fff3c4;color:#6b5600;border:1px dashed #d6b400;border-radius:6px;padding:2px 8px;margin-bottom:10px}
+.ph{background:#fff3c4;border-bottom:1px solid #e6cf6a;font-size:13px;text-align:center;padding:8px 12px;color:#5b4a00}
+.top{background:var(--sage);color:#fff;font-size:13px}
+.top .wrap{display:flex;justify-content:space-between;gap:12px;padding:8px 20px;flex-wrap:wrap}
+header.nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+header.nav .wrap{display:flex;align-items:center;gap:22px;padding:14px 20px}
+.logo{font-family:Georgia,serif;font-size:22px;color:var(--rose-d);font-weight:700}
+nav{display:flex;gap:18px;font-size:15px;flex:1;flex-wrap:wrap}
+nav a:hover{color:var(--rose)}
+.search{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;min-width:200px;color:var(--mute)}
+.cart{background:var(--rose);color:#fff;border-radius:999px;padding:8px 16px;font-size:14px}
+.hero{background:linear-gradient(120deg,var(--blush),#fff 60%,var(--sage-l));padding:56px 0}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.hero h1{font-size:44px;margin-bottom:12px}
+.hero p.sub{color:var(--mute);font-size:18px;margin-bottom:22px}
+.quick{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px;display:grid;grid-template-columns:repeat(3,1fr) auto;gap:10px;box-shadow:0 8px 24px rgba(194,69,107,.08)}
+.quick label{font-size:12px;color:var(--mute);display:block;margin-bottom:4px}
+.quick select,.quick input{width:100%;padding:10px;border:1px solid var(--line);border-radius:10px;font-size:14px;background:#fff}
+.btn{display:inline-block;background:var(--rose);color:#fff;border:0;border-radius:10px;padding:12px 20px;font-size:15px;cursor:pointer;font-weight:600}
+.btn:hover{background:var(--rose-d)}
+.btn.alt{background:#fff;color:var(--rose-d);border:1px solid var(--rose)}
+.heroimg{aspect-ratio:4/3;border-radius:22px;background:radial-gradient(circle at 30% 30%,#f7c3d3,#e58aa6 55%,#b7476b);display:grid;place-items:center;color:#fff;font-size:15px;text-align:center;padding:20px}
+.trust{background:var(--sage-l);padding:22px 0}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.trust div{font-size:14px}.trust b{display:block;color:var(--sage);margin-bottom:2px}
+h2.t{font-size:30px;margin-bottom:6px}
+.lead{color:var(--mute);margin-bottom:22px}
+.occ{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.occ a{border:1px solid var(--line);border-radius:var(--r);padding:26px 14px;text-align:center;background:#fff;transition:.15s}
+.occ a:hover{border-color:var(--rose);transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.06)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font-size:14px;cursor:pointer}
+.chip.on{background:var(--rose);color:#fff;border-color:var(--rose)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.card .img{aspect-ratio:1/1;display:grid;place-items:center;color:#fff;font-size:13px;text-align:center;padding:10px}
+.card .b{padding:12px 14px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:16px;font-family:"Segoe UI",sans-serif;font-weight:600}
+.stars{color:#d99a00;font-size:13px}.stars span{color:var(--mute)}
+.price{font-weight:700;color:var(--rose-d)}.price s{color:var(--mute);font-weight:400;font-size:13px;margin-left:6px}
+.split{font-size:12px;color:var(--mute)}
+.card .btn{margin-top:auto;padding:9px 12px;font-size:14px;text-align:center}
+.budget{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.budget a{background:var(--blush);border-radius:var(--r);padding:22px;text-align:center;font-weight:600}
+.budget a small{display:block;font-weight:400;color:var(--mute);margin-top:4px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
+.steps div{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px;counter-increment:s}
+.steps div:before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--rose);color:#fff;font-weight:700;margin-bottom:10px}
+.alt-bg{background:#fcf7f9}
+.rev{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev div{border:1px solid var(--line);border-radius:var(--r);padding:18px;background:#fff;font-size:14px}
+.rev .pic{aspect-ratio:16/10;background:#eee;border-radius:10px;margin-bottom:10px;display:grid;place-items:center;color:var(--mute);font-size:12px}
+.area{display:flex;gap:10px;flex-wrap:wrap}
+.area input{flex:1;min-width:220px;padding:12px;border:1px solid var(--line);border-radius:10px;font-size:15px}
+.blog{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.blog a{border:1px solid var(--line);border-radius:var(--r);padding:18px;background:#fff}
+.blog small{color:var(--rose)}
+details{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fff;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}
+details p{margin-top:8px;color:var(--mute);font-size:14px}
+.cta{background:linear-gradient(120deg,var(--rose),var(--rose-d));color:#fff;border-radius:22px;padding:38px;display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center}
+.cta input{width:100%;padding:12px;border:0;border-radius:10px;margin-bottom:10px;font-size:15px}
+.cta .btn{background:#fff;color:var(--rose-d);width:100%}
+footer{background:#2a2226;color:#d8cdd2;padding:36px 0;font-size:14px;margin-top:48px}
+footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px}
+footer b{color:#fff;display:block;margin-bottom:8px}
+.fab{position:fixed;right:16px;bottom:16px;display:flex;flex-direction:column;gap:10px;z-index:20}
+.fab a{background:var(--sage);color:#fff;border-radius:999px;padding:12px 18px;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.2);text-align:center}
+.fab a.z{background:#0068ff}
+@media(max-width:860px){
+ .hero .wrap,.cta,footer .wrap{grid-template-columns:1fr}
+ .hero h1{font-size:32px}.quick{grid-template-columns:1fr}
+ .trust .wrap,.occ,.budget,.steps{grid-template-columns:repeat(2,1fr)}
+ .grid{grid-template-columns:repeat(2,1fr)}.rev,.blog{grid-template-columns:1fr}
+ nav,.search{display:none}
+ .fab{flex-direction:row;left:12px;right:12px;bottom:12px}.fab a{flex:1}
+}
+</style>
+</head>
+<body>
+
+<div class="ph"><b>BẢN DEMO KHUNG BỐ CỤC.</b> Tên, giá, số điện thoại, địa chỉ là <b>[ĐIỀN]</b> hoặc giữ chỗ; ảnh là khối màu tạm. Chưa phải theme WordPress.</div>
+
+<!-- 1. Thanh trên -->
+<div class="top"><div class="wrap"><span>Đặt hoa: <b>[ĐIỀN SĐT]</b> · Zalo <b>[ĐIỀN]</b></span><span>Nhận đơn <b>[ĐIỀN GIỜ]</b> · Giao khu vực <b>[ĐIỀN]</b></span></div></div>
+
+<!-- 2. Menu -->
+<header class="nav"><div class="wrap">
+ <a class="logo" href="#">[TÊN THƯƠNG HIỆU]</a>
+ <nav><a href="#ban-chay">Cửa hàng</a><a href="#theo-dip">Theo dịp</a><a href="#ngan-sach">Theo ngân sách</a><a href="#khu-vuc">Khu vực giao</a><a href="#cam-nang">Cẩm nang</a><a href="#lien-he">Liên hệ</a></nav>
+ <div class="search">Tìm hoa, dịp, loại hoa…</div>
+ <a class="cart" href="#">Giỏ hàng (0)</a>
+</div></header>
+
+<!-- 3. Hero -->
+<div class="hero"><div class="wrap">
+ <div>
+  <h1>Hoa tươi giao tận nơi ở Hà Nội. Chọn đúng bó hoa trong vài bước.</h1>
+  <p class="sub">Chọn dịp, chọn ngân sách, chọn giờ nhận. Giá rõ từng khoản, có ảnh hoa thật trước khi giao.</p>
+  <div class="quick">
+   <div><label>Dịp tặng</label><select><option>Sinh nhật</option><option>Khai trương</option><option>Chúc mừng</option><option>Kỷ niệm</option><option>Chia buồn</option></select></div>
+   <div><label>Ngân sách</label><select><option>Dưới 500k</option><option>500k – 1 triệu</option><option>1 – 1,5 triệu</option><option>Trên 1,5 triệu</option></select></div>
+   <div><label>Ngày giờ nhận</label><input type="text" placeholder="Chọn ngày, giờ"></div>
+   <a class="btn" href="#ban-chay" style="align-self:end">Xem hoa phù hợp</a>
+  </div>
+ </div>
+ <div class="heroimg">[Ảnh chủ đạo: bó hoa đẹp nhất của thương hiệu, ảnh thật]</div>
+</div></div>
+
+<!-- 4. Cam kết -->
+<div class="trust"><div class="wrap">
+ <div><b>Giá rõ từng khoản</b>Hoa + công gói + phí giao, hiện trước khi đặt. <i>(chỉ dùng khi chính sách đúng như vậy)</i></div>
+ <div><b>Ảnh hoa thật trước khi giao</b>Nhận ảnh xác nhận qua Zalo.</div>
+ <div><b>Giờ giao hẹn trước</b>Chọn ngày giờ ngay khi đặt.</div>
+ <div><b>Thay hoa có điều kiện rõ</b>Quy tắc ghi công khai: <b>[ĐIỀN]</b>.</div>
+</div></div>
+
+<!-- 5. Theo dịp -->
+<section id="theo-dip"><div class="wrap">
+ <span class="tag">Khối 5 · Chọn theo dịp</span>
+ <h2 class="t">Bạn đang tìm hoa cho dịp nào?</h2><p class="lead">Chạm vào dịp để xem các mẫu phù hợp.</p>
+ <div class="occ">
+  <a href="#">Sinh nhật</a><a href="#">Khai trương</a><a href="#">Chúc mừng</a><a href="#">Cưới</a>
+  <a href="#">Kỷ niệm / Tình yêu</a><a href="#">Chia buồn</a><a href="#">Cảm ơn</a><a href="#">Hoa kèm quà</a>
+ </div>
+</div></section>
+
+<!-- 6. Bán chạy (lọc được) -->
+<section id="ban-chay" class="alt-bg"><div class="wrap">
+ <span class="tag">Khối 6 · Gian hàng · bấm thử bộ lọc</span>
+ <h2 class="t">Được chọn nhiều nhất</h2><p class="lead">Giá trong demo là giữ chỗ, sẽ thay bằng giá thật của thương hiệu.</p>
+ <div class="chips" id="chips">
+  <span class="chip on" data-f="all">Tất cả</span><span class="chip" data-f="sn">Sinh nhật</span><span class="chip" data-f="kt">Khai trương</span><span class="chip" data-f="ky">Kỷ niệm</span><span class="chip" data-f="qua">Hoa kèm quà</span>
+ </div>
+ <div class="grid" id="grid"></div>
+</div></section>
+
+<!-- 7. Ngân sách -->
+<section id="ngan-sach"><div class="wrap">
+ <span class="tag">Khối 7 · Chọn theo ngân sách</span>
+ <h2 class="t">Chọn theo ngân sách của bạn</h2><p class="lead">Mốc giá bám phân khúc thị trường Hà Nội đã khảo sát; mốc thật do chủ dự án chốt.</p>
+ <div class="budget">
+  <a href="#">Dưới 500k<small>Quà nhỏ, tặng nhanh</small></a>
+  <a href="#">500k – 1 triệu<small>Vùng khách chọn nhiều nhất</small></a>
+  <a href="#">1 – 1,5 triệu<small>Bó, giỏ nổi bật</small></a>
+  <a href="#">Trên 1,5 triệu<small>Quà trang trọng, kệ, lan</small></a>
+ </div>
+</div></section>
+
+<!-- 8. Kệ khai trương + lan -->
+<section class="alt-bg"><div class="wrap">
+ <span class="tag">Khối 8 · Nhóm giá trị cao</span>
+ <h2 class="t">Kệ hoa khai trương và lan hồ điệp</h2><p class="lead">Chọn mẫu, chọn giờ, giao đúng lễ. Có ảnh bối cảnh khi đặt tại địa điểm.</p>
+ <div class="grid">
+  <div class="card"><div class="img" style="background:linear-gradient(135deg,#d9a441,#b8742a)">[Ảnh kệ hoa]</div><div class="b"><h3>Kệ khai trương [Tên mẫu]</h3><div class="price">xxx.000đ</div><a class="btn" href="#">Xem mẫu</a></div></div>
+  <div class="card"><div class="img" style="background:linear-gradient(135deg,#8c6bb1,#5d3f86)">[Ảnh lan hồ điệp]</div><div class="b"><h3>Lan hồ điệp [Tên mẫu]</h3><div class="price">xxx.000đ</div><a class="btn" href="#">Xem mẫu</a></div></div>
+  <div class="card"><div class="img" style="background:linear-gradient(135deg,#d96a5b,#a8402f)">[Ảnh kệ hoa]</div><div class="b"><h3>Kệ chúc mừng [Tên mẫu]</h3><div class="price">xxx.000đ</div><a class="btn" href="#">Xem mẫu</a></div></div>
+  <div class="card"><div class="img" style="background:linear-gradient(135deg,#6fa38a,#3f6e58)">[Ảnh kệ hoa]</div><div class="b"><h3>Kệ hoa [Tên mẫu]</h3><div class="price">xxx.000đ</div><a class="btn" href="#">Xem mẫu</a></div></div>
+ </div>
+</div></section>
+
+<!-- 9. Quy trình -->
+<section><div class="wrap">
+ <span class="tag">Khối 9 · Quy trình</span>
+ <h2 class="t">Đặt hoa trong 4 bước</h2><p class="lead">Ngắn gọn, không phải gọi điện nếu bạn không muốn.</p>
+ <div class="steps">
+  <div><b>Chọn hoa</b><br>Lọc theo dịp, giá, màu, người nhận.</div>
+  <div><b>Chọn ngày giờ và viết lời chúc</b><br>Ngay trong giỏ hàng.</div>
+  <div><b>Nhận ảnh xác nhận</b><br>Ảnh hoa thật qua Zalo trước khi giao.</div>
+  <div><b>Hoa đến tay người nhận</b><br>Theo giờ đã hẹn.</div>
+ </div>
+</div></section>
+
+<!-- 10. Bằng chứng -->
+<section class="alt-bg"><div class="wrap">
+ <span class="tag">Khối 10 · Bằng chứng (chỉ dùng nội dung thật, có xin phép khách)</span>
+ <h2 class="t">Khách nói gì sau khi nhận hoa</h2><p class="lead">Ảnh thật của khách, đánh giá có tên (hoặc tên viết tắt nếu khách đồng ý).</p>
+ <div class="rev">
+  <div><div class="pic">[Ảnh khách nhận hoa]</div>“[Đánh giá thật của khách]”<br><small>— [Tên viết tắt], [Dịp]</small></div>
+  <div><div class="pic">[Ảnh khách nhận hoa]</div>“[Đánh giá thật của khách]”<br><small>— [Tên viết tắt], [Dịp]</small></div>
+  <div><div class="pic">[Ảnh khách nhận hoa]</div>“[Đánh giá thật của khách]”<br><small>— [Tên viết tắt], [Dịp]</small></div>
+ </div>
+</div></section>
+
+<!-- 11. Khu vực giao -->
+<section id="khu-vuc"><div class="wrap">
+ <span class="tag">Khối 11 · Khu vực giao</span>
+ <h2 class="t">Nhập khu vực để xem phí giao</h2><p class="lead">Chỉ hiện các khu vực thương hiệu thực sự giao được: <b>[ĐIỀN]</b>.</p>
+ <div class="area"><input placeholder="Quận / phường nhận hoa"><a class="btn" href="#">Kiểm tra phí và thời gian</a></div>
+</div></section>
+
+<!-- 12. Cẩm nang -->
+<section id="cam-nang" class="alt-bg"><div class="wrap">
+ <span class="tag">Khối 12 · Cẩm nang (SEO)</span>
+ <h2 class="t">Cẩm nang chọn hoa</h2><p class="lead">Bài viết giúp khách chọn đúng và giúp website lên Google.</p>
+ <div class="blog">
+  <a href="#"><small>Ý nghĩa hoa</small><h3>[Tiêu đề bài 1]</h3></a>
+  <a href="#"><small>Cách chọn hoa</small><h3>[Tiêu đề bài 2]</h3></a>
+  <a href="#"><small>Kiêng kỵ khi tặng hoa</small><h3>[Tiêu đề bài 3]</h3></a>
+ </div>
+</div></section>
+
+<!-- 13. FAQ -->
+<section><div class="wrap">
+ <span class="tag">Khối 13 · Hỏi đáp</span>
+ <h2 class="t">Câu hỏi thường gặp</h2><p class="lead"></p>
+ <details><summary>Giao hoa trong bao lâu?</summary><p>[ĐIỀN: theo khu vực và khung giờ thực tế, không hứa quá năng lực]</p></details>
+ <details><summary>Có đặt hoa gấp trong ngày được không?</summary><p>[ĐIỀN: giờ chốt đơn, phụ thu nếu có]</p></details>
+ <details><summary>Hoa nhận có giống mẫu không?</summary><p>[ĐIỀN: mức giống mẫu và quy tắc thay hoa theo mùa]</p></details>
+ <details><summary>Thanh toán thế nào?</summary><p>[ĐIỀN: COD, chuyển khoản, thẻ/ví, đặt cọc]</p></details>
+ <details><summary>Đổi trả và hoàn tiền ra sao?</summary><p>[ĐIỀN: điều kiện cụ thể, theo chính sách đã duyệt]</p></details>
+</div></section>
+
+<!-- 14. CTA + lead -->
+<section id="lien-he" style="padding-top:0"><div class="wrap">
+ <div class="cta">
+  <div><h2 style="font-size:30px;margin-bottom:8px">Chưa chọn được? Để lại số, chúng tôi tư vấn.</h2><p>Phản hồi trong <b>[ĐIỀN]</b> phút trong giờ làm việc. Hoặc bấm Zalo / gọi ngay.</p></div>
+  <div>
+   <input placeholder="Tên của bạn"><input placeholder="Số điện thoại hoặc Zalo"><input placeholder="Dịp tặng hoa (sinh nhật, khai trương…)">
+   <a class="btn" href="#">Gửi và nhận tư vấn</a>
+   <p style="font-size:12px;margin-top:8px;opacity:.85">Bằng việc gửi, bạn đồng ý cho chúng tôi dùng thông tin để tư vấn (theo chính sách bảo mật).</p>
+  </div>
+ </div>
+</div></section>
+
+<!-- 15. Chân trang -->
+<footer><div class="wrap">
+ <div><b>[TÊN PHÁP NHÂN / THƯƠNG HIỆU]</b>Địa chỉ: [ĐIỀN]<br>MST / giấy phép: [ĐIỀN]<br>SĐT: [ĐIỀN] · Zalo: [ĐIỀN]<br>Email: [ĐIỀN]</div>
+ <div><b>Cửa hàng</b>Theo dịp<br>Theo kiểu dáng<br>Theo ngân sách</div>
+ <div><b>Hỗ trợ</b>Tra cứu đơn hàng<br>Hỏi đáp<br>Liên hệ</div>
+ <div><b>Chính sách</b>Giao hàng và phí<br>Đổi trả, hoàn tiền<br>Bảo mật dữ liệu<br>Điều khoản</div>
+</div></footer>
+
+<div class="fab"><a href="#">Gọi ngay</a><a class="z" href="#">Chat Zalo</a></div>
+
+<script>
+const items=[
+ {n:"Bó hoa [Tên mẫu 1]",t:["sn","ky"],c:["#f19bb3","#c2456b"]},
+ {n:"Giỏ hoa [Tên mẫu 2]",t:["sn"],c:["#f4b183","#d0743c"]},
+ {n:"Hộp hoa [Tên mẫu 3]",t:["ky","sn"],c:["#c3a1e0","#7e57a8"]},
+ {n:"Bó hướng dương [Tên mẫu 4]",t:["sn","kt"],c:["#f2cf5b","#cf9d12"]},
+ {n:"Giỏ hoa chúc mừng [Tên mẫu 5]",t:["kt"],c:["#8fc3a6","#4d8a6a"]},
+ {n:"Hoa kèm gấu [Tên mẫu 6]",t:["qua","sn"],c:["#f6b4c8","#d4678a"]},
+ {n:"Giỏ hoa kèm trái cây [Tên mẫu 7]",t:["qua"],c:["#f08c6b","#c4552f"]},
+ {n:"Bó hồng [Tên mẫu 8]",t:["ky"],c:["#e5707f","#a82a40"]}
+];
+const g=document.getElementById("grid");
+function draw(f){
+ g.innerHTML=items.filter(i=>f==="all"||i.t.includes(f)).map(i=>`
+ <div class="card"><div class="img" style="background:linear-gradient(135deg,${i.c[0]},${i.c[1]})">[Ảnh sản phẩm thật]</div>
+ <div class="b"><h3>${i.n}</h3><div class="stars">★★★★★ <span>[số đánh giá thật]</span></div>
+ <div class="price">xxx.000đ<s>[giá gốc nếu có]</s></div>
+ <div class="split">Hoa + công gói + phí giao: tách rõ khi đặt</div>
+ <a class="btn" href="#">Đặt nhanh</a></div></div>`).join("");
+}
+draw("all");
+document.getElementById("chips").addEventListener("click",e=>{
+ const c=e.target.closest(".chip");if(!c)return;
+ document.querySelectorAll(".chip").forEach(x=>x.classList.remove("on"));
+ c.classList.add("on");draw(c.dataset.f);
+});
+</script>
+</body>
+</html>
